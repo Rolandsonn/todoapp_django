@@ -1,0 +1,69 @@
+.form {
+  margin: 0 auto;
+  width: 400px;
+  border: 1px solid gray;
+  height: 200px;
+  box-shadow: 5px 9px 16px blue;
+}
+.title {
+  margin-top: 50px;
+  text-align: center;
+  color: #fff;
+}
+body {
+  background-color: rgb(11, 12, 35);
+}
+.content-input {
+  display: block; /* block */
+  margin: 0 auto; /* центр */
+  border: none; /* граница жок */
+  height: 40px; /* высота */
+  width: 80%; /* ширина */
+  margin-top: 30px; /* отступ сверху снаружи */
+  border-radius: 5px; /* радиус углов */
+  outline-width: 1px; /* толщина  */
+  outline-color: blue; /* цвет линии при клике */
+  padding-left: 20px; /* внутренний левый отступ  */
+}
+.form-btn {
+  display: block;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+
+.list {
+  width: 400px;
+  margin: 30px auto;
+  padding: 0;
+  list-style: none;
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.item {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #fff;
+}
+.btn-delete {
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 3px;
+  background-color: red;
+  color: #fff;
+}
+
+.btn-edit {
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 3px;
+  background-color: rgb(40, 59, 229);
+  color: #fff;
+}
